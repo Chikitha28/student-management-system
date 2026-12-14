@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+      <div class="dashboard">
+
+        <!-- Sidebar Menu -->
+       <aside class="sidebar">
+               <h2>Student Portal</h2>
+                 <ul>
+    <li class="active"><a href="index.html">Dashboard</a></li>
+    <li><a href="student.html">Students</a></li>
+    <li><a href="courses.html">Courses</a></li>
+    <li><a href="attendance.html">Attendance</a></li>
+    <li><a href="marks.html">Marks</a></li>
+    <li><a href="reports.html">Reports</a></li>
+    <li><a href="settings.html">Settings</a></li>
+    <li id="logout-btn">Logout</li>
+</ul>
+        </aside>
+
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <h1>Attendance Management</h1>
+            <div class="attendance-container">
+                    <div class="attendance-header">
+                          <input type="text" id="attendance-date" placeholder = "enter a date">
+                          <input type="text" id="search-student" placeholder="Search a Student-">
+                    </div>
+                    <table>
+                        <thead>
+                            <tr>
+                                  <th>Student ID</th>
+                                  <th>Student Name</th>
+                                   <th>Course</th>
+                                    <th>Status</th>
+                                    <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="attendance-list">
+
+                        </tbody>
+                    </table>
+            </div>
+        </div>
+    </div>
+    <script src="attendance.js"></script>
+</body>
+</html>

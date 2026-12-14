@@ -1,0 +1,120 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(224, 235, 231);
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    min-height: 100vh;
+}
+
+.login-container {
+    width: 350px;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.login-container h2{
+  font-size: 30px;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.login-container input{
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  width: 100%;
+  margin-bottom: 25px;
+  outline: none;
+}
+
+.logging{
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    background-color: rgb(92, 92, 195);
+    color: #fff;
+    border: 1px solid #fff;
+    font-size: 20px;
+    border-radius: 10px;
+    width: 100%;
+    text-align: center;
+}
+
+.signup-signature {
+    width: 400px;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.signup-signature h2{
+ font-size: 25px;
+ text-align: center;
+ margin-top: 3px;
+ color: rgb(133, 133, 211);
+}
+
+.signup-signature p{
+ font-size: 15px;
+ text-align: center;
+ margin-top: 3px;
+ margin-bottom: 25px;
+}
+
+
+.signup-signature input{
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  width: 100%;
+  margin-bottom: 20px;
+  outline: none;
+}
+
+
+.signup{
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    background-color: rgb(92, 92, 195);
+    color: #fff;
+    border: 1px solid #fff;
+    font-size: 20px;
+    border-radius: 10px;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.password-box {
+    position: relative;
+    width: 100%;
+}
+
+.password-box input {
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    width: 100%;
+    margin-bottom: 20px;
+    outline: none;
+}
+
+.password-box span {
+    position: absolute;
+    right: 12px;
+    top: 33%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 28px;
+}

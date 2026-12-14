@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <aside class="sidebar">
+               <h2>Student Portal</h2>
+               <ul>
+    <li class="active"><a href="index.html">Dashboard</a></li>
+    <li><a href="student.html">Students</a></li>
+    <li><a href="courses.html">Courses</a></li>
+    <li><a href="attendance.html">Attendance</a></li>
+    <li><a href="marks.html">Marks</a></li>
+    <li><a href="reports.html">Reports</a></li>
+    <li><a href="settings.html">Settings</a></li>
+    <li id="logout-btn">Logout</li>
+</ul>
+        </aside>
+        <div class="main-content">
+               <header>
+                     <h1>Student Management Dashboard</h1>
+                      <p id="welcome-admin">Welcome!</p>
+               </header>
+        <section class="cards">
+             <div class="card">
+                  <h3>Total Students</h3>
+                  <p id="total-students">0</p>
+             </div>
+               <div class="card">
+                  <h3>Total Courses</h3>
+                  <p id="total-courses">0</p>
+             </div>
+               <div class="card">
+                  <h3>Present Students</h3>
+                  <p id="present-count">0</p>
+             </div>
+               <div class="card">
+                  <h3>Absent Students</h3>
+                  <p id="absent-count">0</p>
+             </div>
+             <div class="card">
+                <h3>Not Marked</h3>
+                <p id="not-marked-count">0</p>
+              </div>
+             <div class="card">
+                  <h3>Average Marks</h3>
+                  <p id="average-marks">0</p>
+            </div>
+        </section>
+        <section class="student-section">
+              <h2>Recent Students</h2>
+
+          <div class="add-student">
+
+    <h2>Add New Student</h2>
+
+     <div class="course-filtersed">
+         <input
+        type="text"
+        class="search"
+        id="search-student"
+        placeholder="Search student by name..."
+    >
+    <button id="clear-search">Clear Search</button>
+    <button id="clear-filters">Clear All Filters</button>
+    <select id="course-filter">
+    <option value="">All Courses</option>
+    </select>
+    <button id="export-students">Export Students</button>
+     </div>
+    <input
+        type="text"
+        id="student-name"
+        placeholder="Enter a name"
+        required
+    >
+
+    <input
+        type="email"
+        id="student-email"
+        placeholder="Enter an email"
+        required
+    >
+
+    <input
+        type="text"
+        id="student-course"
+        placeholder="Enter a course"
+        required
+    >
+
+    <button id="add-student-btn">Add Student</button>
+
+</div>
+              <table>
+                   <thead>
+                      <tr> 
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Course</th>
+                        <th>Action</th>
+                        <th>Attendence</th>
+                        <th>Marks</th>
+                        <th>Percentage</th>
+                        <th>Grade</th>
+                      </tr>
+                   </thead>
+
+                   <tbody id="student-list">
+
+                   </tbody>
+
+              </table>
+            <section class="course-summary">
+            <h2>Students by Course</h2>
+             <div id="course-summary"></div>
+           </section>
+        </section>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- Sidebar Menu -->
+       <aside class="sidebar">
+               <h2>Student Portal</h2>
+                <ul>
+                     <li class="active"><a href="index.html">Dashboard</a></li>
+                     <li><a href="student.html">Students</a></li>
+                     <li><a href="courses.html">Courses</a></li>
+                     <li><a href="attendance.html">Attendance</a></li>
+                     <li><a href="marks.html">Marks</a></li>
+                     <li><a href="reports.html">Reports</a></li>
+                      <li><a href="settings.html">Settings</a></li>
+                       <li id="logout-btn">Logout</li>
+                </ul>
+        </aside>
+
+
+        <!-- Main Content -->
+        <div class="main-content">
+
+            <!-- Header -->
+            <header>
+                <h1>Students Management</h1>
+                <p>Manage all your student records here.</p>
+            </header>
+
+
+            <!-- Add Student Section -->
+            <section class="student-section">
+
+
+                <div class="add-student">
+
+
+                 <div class="student-filters">
+                       <input type="text" id="search-student" placeholder="Search student by name" >
+                </div>
+
+                    <h2>Add New Student</h2>
+
+                    <input
+                        type="text"
+                        id="student-name"
+                        placeholder="Enter student name"
+                    >
+
+                    <input
+                        type="email"
+                        id="student-email"
+                        placeholder="Enter student email"
+                    >
+
+                    <input
+                        type="text"
+                        id="student-course"
+                        placeholder="Enter student course"
+                    >
+
+                    <button id="add-student-btn">
+                        Add Student
+                    </button>
+
+                </div>
+
+
+                <!-- Student Table -->
+                <h2>Student List</h2>
+
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Course</th>
+                            <th>Marks</th>
+                            <th>Percentage</th>
+                            <th>Grade</th>
+                            <th>Attendance</th>
+                             <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="student-list">
+                    </tbody>
+
+                </table>
+
+            </section>
+
+        </div>
+
+    </div>
+
+
+    <!-- JavaScript -->
+   <script src="student.js"></script>
+
+</body>
+
+</html>

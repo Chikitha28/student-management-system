@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+     <div class="dashboard">
+
+        <!-- Sidebar Menu -->
+       <aside class="sidebar">
+               <h2>Student Portal</h2>
+                  <ul>
+    <li class="active"><a href="index.html">Dashboard</a></li>
+    <li><a href="student.html">Students</a></li>
+    <li><a href="courses.html">Courses</a></li>
+    <li><a href="attendance.html">Attendance</a></li>
+    <li><a href="marks.html">Marks</a></li>
+    <li><a href="reports.html">Reports</a></li>
+    <li><a href="settings.html">Settings</a></li>
+    <li id="logout-btn">Logout</li>
+</ul>
+        </aside>
+
+    <div class="main-content">
+             <h1>Marks Management</h1>
+       
+        <div class="marks-container">
+            <div class="marks-header">
+                 <input type="text" id="search-student" placeholder="Search student">
+                 <select id="filter-result">
+                       <option value="">All Results</option>
+                       <option value="Pass">Pass</option>
+                        <option value="Fail">Fail</option>
+                 </select>
+           </div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Student ID</th>
+                    <th>Student Name</th>
+                    <th>Course</th>
+                    <th>Total</th>
+                    <th>Percentage</th>
+                    <th>Grade</th>
+                    <th>Result</th>
+                </tr>
+            </thead>
+
+            <tbody id="marks-list"></tbody>
+        </table>
+        </div>    
+    </div> 
+    </div>
+   <script src="marks.js"></script>
+</body>
+</html>

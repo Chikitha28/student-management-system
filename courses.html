@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard">
+
+        <!-- Sidebar Menu -->
+       <aside class="sidebar">
+               <h2>Student Portal</h2>
+                 <ul>
+    <li class="active"><a href="index.html">Dashboard</a></li>
+    <li><a href="student.html">Students</a></li>
+    <li><a href="courses.html">Courses</a></li>
+    <li><a href="attendance.html">Attendance</a></li>
+    <li><a href="marks.html">Marks</a></li>
+    <li><a href="reports.html">Reports</a></li>
+    <li><a href="settings.html">Settings</a></li>
+    <li id="logout-btn">Logout</li>
+</ul>
+        </aside>
+        <!-- Main Content -->
+        <div class="main-content">
+             <h1>Courses Management</h1>
+             <div class="form-container">
+                  <h2>Add New Course</h2>
+                   <input type="text" id="course-name" placeholder="Enter Course">
+                   <input type="text" id="course-duration" placeholder="Enter a course duration">
+                   <input type="text" id="course-fee" placeholder="Enter a course fee">
+                   <button id="add-course-btn">Add Course</button>
+             </div>
+             <input type="text" id="search-course" placeholder="search courses">
+             
+             <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Course Name</th>
+                        <th>Duration</th>
+                        <th>Fee</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="course-list">
+
+                </tbody>
+             </table>
+
+        </div>
+    </div>
+     <script src="courses.js"></script>
+</body>
+</html>

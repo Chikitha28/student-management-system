@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Sidebar Menu -->
+       <aside class="sidebar">
+               <h2>Student Portal</h2>
+                    <ul>
+    <li class="active"><a href="index.html">Dashboard</a></li>
+    <li><a href="student.html">Students</a></li>
+    <li><a href="courses.html">Courses</a></li>
+    <li><a href="attendance.html">Attendance</a></li>
+    <li><a href="marks.html">Marks</a></li>
+    <li><a href="reports.html">Reports</a></li>
+    <li><a href="settings.html">Settings</a></li>
+    <li id="logout-btn">Logout</li>
+</ul>
+        </aside>
+
+        <!-- Main Content -->
+    <div class="main-content">
+              <h1 class="settings-header">Settings</h1>
+         <div class="settings-container">
+
+        <div class="settings-card">
+            <h3>Admin Profile</h3>
+            <p>Manage your admin details.</p>
+            <form id="profile-form">
+
+                <label>Admin Name</label>
+                <input type="text" id="admin-name" placeholder="Enter a admin name">
+ 
+                <label>Admin Email</label>
+                <input type="text" id="admin-email" placeholder="Enter a admin email">
+
+                <button type="submit">Save Profile</button>
+
+            </form>
+        </div>
+
+         <div class="settings-card">
+
+            <h3>Change Password</h3>
+            <p>Update your login password.</p>
+
+            <form id="password-form">
+
+              <label>Current Password</label>
+              <input type="password" id="current-password" required>
+
+              <label>New Password</label>
+              <input type="password" id="new-password" required>
+
+              <label>Confirm Password</label>
+              <input type="password" id="confirm-password" required>
+
+               <button type="submit">Update Password</button>
+
+            </form>
+
+         </div>
+
+        <div class="settings-card">
+
+    <h3>Theme Settings</h3>
+    <p>Choose your preferred theme.</p>
+
+    <div class="theme-options">
+
+        <button id="light-theme">Light Mode</button>
+
+        <button id="dark-theme">Dark Mode</button>
+
+    </div>
+
+</div>
+
+        <div class="settings-card">
+            <h3>Reset Data</h3>
+            <p>Manage your application data.</p>
+
+             <button id="reset-data">Reset All Data</button>
+
+        </div>
+
+         </div>
+    </div>
+ 
+    </div>   
+    <script src="setting.js"></script>     
+</body>
+</html>
